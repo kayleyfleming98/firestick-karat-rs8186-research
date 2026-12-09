@@ -12,6 +12,7 @@ built 2026-11-16.
 | `RS8186-GHOSTLOCK-RESEARCH.md` | GhostLock (CVE-2026-43499) port attempt: full offset pipeline, 11 exploit runs, conclusion that the rtmutex fix is backported in this kernel |
 | `OFFSETS-RS8186.md` | ~30 verified kernel symbol/data offsets (init_task, init_cred, selinux_state, log_buf, task_struct fields) |
 | `TEARDOWN-REPORT.md` | Firmware package teardown: partitions, vbmeta/AVB state, boot/dtbo images, filesystem inventory |
+| `FIRMWARE-MAP.md` | Deep map: partition table with flash targets, boot.img internals, SAR rootfs layout, Fire OS init scripts, vbmeta details, jailbreak cheat-sheet |
 | `FIREOS-QUIRKS.md` | Live-device findings: dev flags, remote keycodes, accessibility quirks, encoder/perf limits, verified-boot notes |
 | `registry-rs8186-entry.c` | Drop-in GhostLock `src/registry.c` target entry for RS8186.3977N |
 | `tools/` | Python analysis scripts: AVB/vbmeta parsing, dtbo extraction, .dat.br→img conversion, ext4 dump, kallsyms/offset hunting, ELF verification |
