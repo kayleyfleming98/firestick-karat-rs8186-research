@@ -1,0 +1,42 @@
+  {
+    .label = "Fire OS 8.1.8.6 (RS8186.3977N / 0033085688196)",
+    .device_match = "karat",
+    .banner_match = "-gbc545f36ef3a",
+    .fp_match = "RS8186.3977N",
+    .ksym = {
+      .kimage_text_base = 0xffffffc010000000ULL,
+
+      .random_misc_fops_off = 0x016d7598ULL,
+      .ashmem_misc_fops_off = 0x01be0c10ULL,
+      .ashmem_fops_off = 0x0173f460ULL,
+      .ashmem_ioctl_off = 0x0101e53cULL,
+      .ashmem_compat_ioctl_off = 0x0101e5dcULL,
+      .ashmem_mmap_off = 0x0100fd14ULL,
+      .ashmem_open_off = 0x0101af28ULL,
+      .ashmem_release_off = 0x0101af20ULL,
+      .ashmem_show_fdinfo_off = 0x01012c70ULL,
+      .ashmem_read_iter_off = 0x01018c44ULL,
+      .configfs_read_file_off = 0x0101883cULL,
+      .configfs_write_bin_file_off = 0x010128b8ULL,
+      .copy_splice_read_off = 0x0101c2c4ULL,
+      .noop_llseek_off = 0x0100aabcULL,
+
+      .init_task_off = 0x01a49d40ULL,
+      .init_uts_ns_off = 0x01a48b28ULL,
+      .empty_zero_page_off = 0x01c61000ULL,
+      .root_task_group_off = 0x01c67b80ULL,
+      .selinux_blob_sizes_off = 0x017a3340ULL,
+      .selinux_enforcing_off = 0x01ca12f8ULL,
+      .security_hook_heads_off = 0x017a2cb0ULL,
+      .kmalloc_caches_off = 0x017a2810ULL,
+      .anon_pipe_buf_ops_off = 0x015db8a0ULL,
+
+      .slide_random_boot_id_data_off = 0x01b40580ULL,
+      .slide_sysctl_bootid_off = 0x01cd2a94ULL,
+      .slide_loggers_0_1_off = 0x01a3e330ULL,
+      .slide_nfulnl_logger_off = 0x01a3e400ULL,
+
+      .init_cred_off = 0x01a5ad28ULL,
+      .panic_scratch_off = 0x01c687c8ULL, /* log_buf, verified via log_buf_addr_get */
+    },
+  },
