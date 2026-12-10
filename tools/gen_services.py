@@ -1,6 +1,6 @@
-import re, os, glob
+import re, os, glob, sys
 
-ROOT = r'D:\firestick-backup\extracted'
+ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), '..', 'extracted')
 rows = []
 for rc in glob.glob(os.path.join(ROOT, '**', '*.rc'), recursive=True):
     try:
@@ -48,5 +48,6 @@ Notes:
 lines = [hdr]
 for r in rows:
     lines.append('| ' + ' | '.join(x.replace('|', '/') for x in r) + ' |')
-open(r'D:\karat-research\SERVICE-INVENTORY.md', 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(__file__), '..', 'SERVICE-INVENTORY.md')
+open(out, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 print(len(rows), 'rows')
